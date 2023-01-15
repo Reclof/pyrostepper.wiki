@@ -4,7 +4,7 @@ Welcome to the pyrostepper wiki!
 
 _Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe deine Anlage, ob sie so reagiert, wie sie soll. Testen, testen, testen und nochmals testen!_
 
-### Vorgeschichte
+# Vorgeschichte
 
 Vor einigen Jahren ging mit das gehörig auf den Pinsel, in der Silvetsernacht immer eine Batterie nach der anderen zu zünden: 
 Karton aufreissen, Zündschnur suchen und auspacken, nach vorne rennen und Batterie hinstellen, wieder Zündschnur suchen, Feuerzeug rauskramen, wieder Zündschnur suchen und anzünden, zurückrennen und dann endlich die Feuerwerksbatterie geniessen. Und wieder von vorn. 
@@ -12,7 +12,7 @@ Bei 15 oder 20 Batterien (Ja ich bin ein Feuerwerksliebhaber) ging mir das also 
 
 Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig erwiesen, sodass ich das Projekt hier auf GitHub veröffentliche.
 
-### Verwendet habe ich:
+## Verwendet habe ich:
 
 * einen Arduino Uno
 * 3 Platinen mit 8 Relais für die Zündungen (für die Galvanische Trennung)
@@ -27,6 +27,6 @@ Mittels eines Kippschalters starte das fuerwerkprogramm (oder ber Kippschalter w
 * Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei EInschalten einen Ungenauen Zustand haben und die Relaus somit vorzeitig anzehen könnten. Also erst die Relais anschalten, wenn der Arduin im Betrieb ist.
 * Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separtem Schalter abgesichert.
 
-## Schaltungen
+# Schaltungen
 
-## Bilder
+# Bilder
