@@ -7,13 +7,14 @@ _Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe d
 ### Vorgeschichte
 
 Vor einigen Jahren ging mit das gehörig auf den Pinsel, in der Silvetsernacht immer eine Batterie nach der anderen zu zünden: 
-Karton aufreissen, Zündschnur suchen und auspacken, nach vorne rennen und Batterie hinstellen, wieder Zündschnur suchen, Feuerzeug rauskramen, wieder Zündschnur suchen und anzünden, zurückrennen und dann endlich die Feuerwerksbatterie geniessen. Und wieder von vorn. Bei 15 oder 20 batterien ging mir das also so auf den geist, sodass ich meine Programmierkentnisse beim Arduino, und meine Eletkrotechnikkenntnisse ebenso auspackte und mal wieder ein Arduino Projekt an den Start brachte.
+Karton aufreissen, Zündschnur suchen und auspacken, nach vorne rennen und Batterie hinstellen, wieder Zündschnur suchen, Feuerzeug rauskramen, wieder Zündschnur suchen und anzünden, zurückrennen und dann endlich die Feuerwerksbatterie geniessen. Und wieder von vorn. 
+Bei 15 oder 20 Batterien (Ja ich bin ein Feuerwerksliebhaber) ging mir das also so auf den Geist, sodass ich meine Programmierkentnisse beim Arduino und meine Eletkrotechnikkenntnisse ebenso auspackte und mal wieder ein Arduino Projekt an den Start brachte.
 
-Mittlerweile hat sich die Anlage im vierten Jahr als sehr zuverlässig erwiesen, sodass ich das Projekt hier auf GitHub veröffentliche.
+Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig erwiesen, sodass ich das Projekt hier auf GitHub veröffentliche.
 
 ### Verwendet habe ich:
 
-* eine Arduino Uno
+* einen Arduino Uno
 * 3 Platinen mit 8 Relais für die Zündungen (für die Galvanische Trennung)
 * die insgesammt 24 Relais werden mit frei hintereinandergeschalteten 74HC595 Shift Registern angesprochen
 * Dazu ein zweites Schieberegister, um eine 7-Segementanzeige anzusteuern
