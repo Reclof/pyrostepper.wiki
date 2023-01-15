@@ -2,7 +2,7 @@ Welcome to the pyrostepper wiki!
 
 **Safety First! Sicherheit geht vor!**
 
-_Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe deine Anlage, ob sie so reagiert, wie sie soll, Testen, testen, testen und nochmals testen!_
+_Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe deine Anlage, ob sie so reagiert, wie sie soll. Testen, testen, testen und nochmals testen!_
 
 ### Vorgeschichte
 
