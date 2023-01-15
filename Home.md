@@ -27,3 +27,6 @@ Mittels eines Kippschalters starte das fuerwerkprogramm (oder ber Kippschalter w
 * Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei EInschalten einen Ungenauen Zustand haben und die Relaus somit vorzeitig anzehen könnten. Also erst die Relais anschalten, wenn der Arduin im Betrieb ist.
 * Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separtem Schalter abgesichert.
 
+## Schaltungen
+
+## Bilder
