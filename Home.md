@@ -33,6 +33,13 @@ Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll gepr�
 
 # Schaltungen
 
+## Ansteuerung Relaiskarten
+
+Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Die Schieberegister kännen nur geringe Ströme schalten, also musste eine möglichst praktikable Lösung her, ohen irgendwelche Verstärker dafür zu bauen. In der Bucht gibt es diverse fertige Platinen. Suche nach dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
+In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der ICs habe ich nur am ersten IC mit dargestellt. Der Rest sollte selbsterklärend sein:
+
+https://github.com/Reclof/pyrostepper/blob/main/SchemaSchieberegisterRelais.png
+
 ## Steuerungstasten
 Für die Steuerung innerhalb der App habe ich 5 Tasten per Widerstandnetzwerk an einen Analogeingang angeschlossen:
 
