@@ -35,6 +35,8 @@ Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll gepr�
 
 ## Resettaster
 
+![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
+
 Da das LCD nach dem Start manchmal rumspackt - ich vermute, es ist nicht shnhell genug initialisiert - habe ich den Reset mit nach drausen geführt:
 Beim Einschalten bleibt das Display ohne Anzeige. Mache ich einen Reset mittes Resettaste, so startet der Arduino neu und die Anzeige kommt mit hoch:
 
