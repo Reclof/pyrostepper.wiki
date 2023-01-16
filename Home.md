@@ -15,7 +15,7 @@ Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig er
 ## Verwendet habe ich:
 
 * einen Arduino Uno
-* 3 Platinen mit 8 Relais für die Zündungen (für die Galvanische Trennung)
+* 3 Platinen mit je 8 Relais für die Zündungen 
 * die insgesammt 24 Relais werden mit frei hintereinandergeschalteten 74HC595 Shift Registern angesprochen
 * Dazu ein zweites Schieberegister, um eine 7-Segementanzeige anzusteuern
 * 24 LEDs als kleine Info, (die LEDS sind Parallel zu den Scheiberegistern der Relais geschaltet und nicht separat)
@@ -26,6 +26,10 @@ Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig er
 Mittels eines Kippschalters starte das fuerwerkprogramm (oder ber Kippschalter wieder aus)
 * Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei EInschalten einen Ungenauen Zustand haben und die Relaus somit vorzeitig anzehen könnten. Also erst die Relais anschalten, wenn der Arduin im Betrieb ist.
 * Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separtem Schalter abgesichert.
+
+# ToDo
+
+Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll geprüft werden, ob die Brückenzünder an den Kanälen angeschlossen sind und der Status soll auf dem LCD ausgeben werden. (Geplant sind zwei 74HC4067 - 16-Kanal Multiplexer)
 
 # Schaltungen
 
