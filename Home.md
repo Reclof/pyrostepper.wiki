@@ -18,14 +18,15 @@ Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig er
 * 3 Platinen mit je 8 Relais für die Zündungen 
 * die insgesammt 24 Relais werden mit frei hintereinandergeschalteten 74HC595 Shift Registern angesprochen
 * Dazu ein zweites Schieberegister, um eine 7-Segementanzeige anzusteuern
-* 24 LEDs als kleine Info, (die LEDS sind Parallel zu den Scheiberegistern der Relais geschaltet und nicht separat)
+* 24 LEDs als kleine Info, (die LEDS sind parallel zu den Relais geschaltet, die über die Schieberegister angesprochen werden. Der Strom der Schieberegister reicht für die Optokoppler der Relais und einer LED je Kanal aus)
+* 12 Lautsprecherterminals mit den einfachen Klemmanschlüssen (Doppelausführung) dienen zum zügigen Anschließen der Zündbrücken.
 * Dieses Jahr habe ich dann ein LCD Display (4 Zeilen a 20 Zeichen) per I2C integriert
 * Sowie 5 Taster, die für die Programmierung der einzelnen Sequenzen vorhanden sind. (Angeschlossen an einem Analogeingang mittels Widerstandsnetzwerk - klassisch halt)
 * Die Zeiten für die Sequenzen werden im Eeprom des Arduino gespeichert.
-* Dazu habe ich noch den Resettaster des Arduino nach Aussne gelegt, da das Display bei ANachluss der Powerbank nicht immer direkt startet. 
-Mittels eines Kippschalters starte das fuerwerkprogramm (oder ber Kippschalter wieder aus)
-* Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei EInschalten einen Ungenauen Zustand haben und die Relaus somit vorzeitig anzehen könnten. Also erst die Relais anschalten, wenn der Arduin im Betrieb ist.
-* Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separtem Schalter abgesichert.
+* Dazu habe ich noch den Resettaster des Arduino nach Aussen gelegt, da das Display bei Anschluss der Powerbank nicht immer direkt startet. 
+* Mittels eines Kippschalters starte das Feuerrwerkprogramm (oder per Kippschalter wieder aus)
+* Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei Einschalten einen undefinierten Zustand haben und die Relaus somit vorzeitig anziehen können. Also erst die Relais einschalten, wenn der Arduino im Betrieb ist.
+* Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separatem Schalter abgesichert.
 
 # ToDo
 
