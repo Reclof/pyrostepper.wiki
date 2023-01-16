@@ -33,6 +33,11 @@ Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll gepr�
 
 # Schaltungen
 
+## Steuerungstasten
+Für die Steuerung innerhalb der App habe ich 5 Tasten per Widerstandnetzwerk an einen Analogeingang angeschlossen:
+
+![Tasten](https://github.com/Reclof/pyrostepper/blob/main/taster.png)
+
 ## Resettaster
 
 ![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
