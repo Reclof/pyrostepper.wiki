@@ -29,7 +29,8 @@ Mittels eines Kippschalters starte das fuerwerkprogramm (oder ber Kippschalter w
 
 # ToDo
 
-Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll geprüft werden, ob die Brückenzünder an den Kanälen angeschlossen sind und der Status soll auf dem LCD ausgeben werden. (Geplant sind zwei 74HC4067 - 16-Kanal Multiplexer)
+Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll geprüft werden, ob die Brückenzünder an den Kanälen angeschlossen sind und der Status soll auf dem LCD ausgeben werden. (Geplant sind zwei 74HC4067 - 16-Kanal Multiplexer). 
+Hierzu habe ich grade noch so die vier benötigten digitalen Ausgänge sowie 2 Analogeingänge am Arduino Uno zur Verfügung. Somit ist der kleine Prozessor dann auch gut ausgelegt. Wenn noch mehr dran soll (Ich wüsste zur Zeit nicht, was noch dran sollte), muss alles weitere am I2C angeschlossen werden - oder es muss ein größerer Arduino herhalten. Ich vermute, das dann auch der Programmplatz dann ein wenig eng wird, denn derzeit sind ca 9kB belegt (wenn die serielle Schnittstelle aus ist).
 
 # Schaltungen
 
@@ -46,12 +47,15 @@ Für die Steuerung innerhalb der App habe ich 5 Tasten per Widerstandsnetzwerk a
 
 ![Tasten](https://github.com/Reclof/pyrostepper/blob/main/taster.png)
 
+## LCD Display
+
+Für informationen und zur Programmierung der Sequenzen habe ich dieses Jahr der Anlage auch ein LCD Display gespendet. Das LCD ist am I2C-Bus angeschlossen. Eine grafische Darstellung baue ich hier vorerst nicht ein. Der Anschluss erfolgt ganz einfach am I2C Bus des Arduino mittels der 2 Datenleitungen sowie der Spannungsversorgung und die Masse. Wer nicht weis, wie das geht: Ein wenig googlen hilft da schnell. Suche nach "arduino i2c LCD 20x4".
+
 ## Resettaster
 
 Da das LCD nach dem Start manchmal rumspackt - ich vermute, es ist nicht schnell genug initialisiert - habe ich den Reset mit nach drausen geführt:
 Beim Einschalten bleibt das Display ohne Anzeige. Mache ich einen Reset mittes Resettaste, so startet der Arduino neu und die Anzeige kommt mit hoch:
 
 ![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
-
 
 # Bilder
