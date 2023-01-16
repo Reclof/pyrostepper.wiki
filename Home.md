@@ -6,7 +6,7 @@ _Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe d
 
 # Vorgeschichte
 
-Vor einigen Jahren ging mit das gehörig auf den Pinsel, in der Silvetsernacht immer eine Batterie nach der anderen zu zünden: 
+Vor einigen Jahren ging mit das gehörig auf den Pinsel, in der Silvesternacht immer eine Batterie nach der anderen zu zünden: 
 Karton aufreissen, Zündschnur suchen und auspacken, nach vorne rennen und Batterie hinstellen, wieder Zündschnur suchen, Feuerzeug rauskramen, wieder Zündschnur suchen und anzünden, zurückrennen und dann endlich die Feuerwerksbatterie geniessen. Und wieder von vorn. 
 Bei 15 oder 20 Batterien (Ja ich bin ein Feuerwerksliebhaber) ging mir das also so auf den Geist, sodass ich meine Programmierkentnisse beim Arduino und meine Eletkrotechnikkenntnisse ebenso auspackte und mal wieder ein Arduino Projekt an den Start brachte.
 
@@ -35,23 +35,23 @@ Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll gepr�
 
 ## Ansteuerung Relaiskarten
 
-Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Die Schieberegister kännen nur geringe Ströme schalten, also musste eine möglichst praktikable Lösung her, ohen irgendwelche Verstärker dafür zu bauen. In der Bucht gibt es diverse fertige Platinen. Suche nach dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
+Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Da die Schieberegister nur geringe Ströme schalten können, musste eine möglichst praktikable Lösung her, ohenne irgendwelche Verstärker dafür zu bauen. In der Bucht gibt es diverse fertige Platinen. Suche dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
 In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der ICs habe ich nur am ersten IC mit dargestellt. Der Rest sollte selbsterklärend sein:
 
 ![](https://github.com/Reclof/pyrostepper/blob/main/SchemaSchieberegisterRelais.png)
 
 ## Steuerungstasten
-Für die Steuerung innerhalb der App habe ich 5 Tasten per Widerstandnetzwerk an einen Analogeingang angeschlossen:
+
+Für die Steuerung innerhalb der App habe ich 5 Tasten per Widerstandsnetzwerk an einen Analogeingang angeschlossen. Die Widerstandswerte dürfen natürlich auch andere sein. Auf jeden Fall muss der Sketch angepasst werden (in der Funktion _void getTaste()_ )! Nimm dazu die Serielle Schnittstelle mit dem Terminal zur Hilfe, um die richtigen Werte zu finden.
 
 ![Tasten](https://github.com/Reclof/pyrostepper/blob/main/taster.png)
 
 ## Resettaster
 
-![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
-
-Da das LCD nach dem Start manchmal rumspackt - ich vermute, es ist nicht shnhell genug initialisiert - habe ich den Reset mit nach drausen geführt:
+Da das LCD nach dem Start manchmal rumspackt - ich vermute, es ist nicht schnell genug initialisiert - habe ich den Reset mit nach drausen geführt:
 Beim Einschalten bleibt das Display ohne Anzeige. Mache ich einen Reset mittes Resettaste, so startet der Arduino neu und die Anzeige kommt mit hoch:
 
+![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
 
 
 # Bilder
