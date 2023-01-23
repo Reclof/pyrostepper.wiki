@@ -27,11 +27,7 @@ Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig er
 * Mittels eines Kippschalters starte das Feuerrwerkprogramm (oder per Kippschalter wieder aus)
 * Für die Sicherheit habe ich die Betriebsspannung der Relaisplatinen separat geschaltet, da die Schieberegister bei Einschalten einen undefinierten Zustand haben und die Relaus somit vorzeitig anziehen können. Also erst die Relais einschalten, wenn der Arduino im Betrieb ist.
 * Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separatem Schalter abgesichert.
-
-# ToDo
-
-Implementierung von Messungen der angeschlossenen Brückenzünder: Es soll geprüft werden, ob die Brückenzünder an den Kanälen angeschlossen sind und der Status soll auf dem LCD ausgeben werden. (Geplant sind zwei 74HC4067 - 16-Kanal Multiplexer). 
-Hierzu habe ich grade noch so die vier benötigten digitalen Ausgänge sowie 2 Analogeingänge am Arduino Uno zur Verfügung. Somit ist der kleine Prozessor dann auch gut ausgelegt. Wenn noch mehr dran soll (Ich wüsste zur Zeit nicht, was noch dran sollte), muss alles weitere am I2C angeschlossen werden - oder es muss ein größerer Arduino herhalten. Ich vermute, das dann auch der Programmplatz dann ein wenig eng wird, denn derzeit sind ca 9kB belegt (wenn die serielle Schnittstelle aus ist).
+* Messung aller 24 Kanäle mit einem MUX (74HC4067, 16 Kanal Multiplexer). Alle 24 Kanäle werden geprüft, ob eine Zündbrücke angeschlossen ist. Hier könnte auch der Widerstand errechnet werden, es reicht aber für meine Bedürfnisse aus.
 
 # Schaltungen
 
@@ -58,5 +54,14 @@ Da das LCD nach dem Start manchmal rumspackt - ich vermute, es ist nicht schnell
 Beim Einschalten bleibt das Display ohne Anzeige. Mache ich einen Reset mittes Resettaste, so startet der Arduino neu und die Anzeige kommt mit hoch:
 
 ![Resettaster](https://github.com/Reclof/pyrostepper/blob/main/reset.png)
+
+## Zündbrückenmessung
+
+Die Zündbrücken werden je Kanal einzeln ausgelesen. Dazu nutze ich 2 MUX, die paralel mittels 4 Bit angesteuert werden. Die Ausgänge der beiden Mux werden dann an zwei untershiedlichen Analogeingängen angeschlossen. So kan ich die 24 Kanäle einfach auslesen und auswerten. 
+Die Schaltung ist hier schematisch zu sehen, sonnst verliert ch hier die Übersicht. Ich habe nur 2 Kanäle eines Mux komplett dargesellt. Die kleinen Widersränge (3,3Ohm sollen die Zündbrücken darstellen), die 1.5kOhm sind die Widerstands.
+Wird eine Spannung gemessen, ist eine Brücke vorhanden. Wird keine Spannung gemessen, (also Hochohmeig), so ist keine Spannung messbar und es ist leine Zündbrücke vorhanden oder es liegt eine Unterbrechung vor.
+
+
+
 
 # Bilder
