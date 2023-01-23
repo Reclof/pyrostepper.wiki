@@ -29,12 +29,14 @@ Mittlerweile hat sich die Anlage im vierten Jahr (2023) als sehr zuverlässig er
 * Und zum zusätzlichen Schutz habe ich die Zündspannung für die elektrischen Zünder noch mal mit einem separatem Schalter abgesichert.
 * Messung aller 24 Kanäle mit einem MUX (74HC4067, 16 Kanal Multiplexer). Alle 24 Kanäle werden geprüft, ob eine Zündbrücke angeschlossen ist. Hier könnte auch der Widerstand errechnet werden, aber hier reicht es für meine Bedürfnisse aus - es wird am Display nur ein * oder ein - angezeigt. (Anmerkung: Niederohmiges Messen ist ggf. für das Netzteil des Arduino ein wenig zu viel, ich habe es erst gar nicht ausprobiert...)
 
+Eine Zündung über MosFets wollte ich vermeiden. Ich habe da lieber in die Fertigbauteilkiste gegriffen und entsprechend Relaiskarten mit kompletter Beschaltung (Optokopplter, Verstärkerschaltung etc) ausgewählt.
+
 # Schaltungen
 
 ## Ansteuerung Relaiskarten
 
-Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Da die Schieberegister nur geringe Ströme schalten können, musste eine möglichst praktikable Lösung her, ohenne irgendwelche Verstärker dafür zu bauen. In der Bucht gibt es diverse fertige Platinen. Suche dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
-In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der ICs habe ich nur am ersten IC mit dargestellt. Der Rest sollte selbsterklärend sein:
+Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Da die Schieberegister nur geringe Ströme schalten können, musste eine möglichst praktikable Lösung her, ohne irgendwelche Verstärker dafür zu bauen. In der "Bucht" gibt es diverse fertige Platinen. Suche dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
+In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der Schieberegisterhabe ich nur am ersten Register mit dargestellt. Der Rest sollte selbsterklärend sein:
 
 ![](https://github.com/Reclof/pyrostepper/blob/main/SchemaSchieberegisterRelais.png)
 
