@@ -59,9 +59,9 @@ Beim Einschalten bleibt das Display ohne Anzeige. Mache ich einen Reset mittes R
 
 Die Zündbrücken werden je Kanal einzeln ausgelesen. Dazu nutze ich 2 MUX, die paralel mittels 4 Bit angesteuert werden. Die Ausgänge der beiden Mux werden dann an zwei untershiedlichen Analogeingängen angeschlossen. So kan ich die 24 Kanäle einfach auslesen und auswerten. 
 Die Schaltung ist hier schematisch zu sehen, sonnst verliert ch hier die Übersicht. Ich habe nur 2 Kanäle eines Mux komplett dargesellt. Die kleinen Widersränge (3,3Ohm sollen die Zündbrücken darstellen), die 1.5kOhm sind die Widerstands.
-Wird eine Spannung gemessen, ist eine Brücke vorhanden. Wird keine Spannung gemessen, (also Hochohmeig), so ist keine Spannung messbar und es ist leine Zündbrücke vorhanden oder es liegt eine Unterbrechung vor.
+Wird eine Spannung gemessen, ist eine Brücke vorhanden. Wird keine Spannung gemessen, (also Hochohmeig), so ist keine Spannung messbar und es ist keine Zündbrücke vorhanden oder es liegt eine Unterbrechung vor.
 
-
+![](https://github.com/Reclof/pyrostepper/blob/main/mux.png)
 
 
 # Bilder
