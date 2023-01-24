@@ -75,3 +75,7 @@ Wird eine Spannung gemessen, ist eine Brücke vorhanden. Wird keine Spannung gem
 
 
 # Bilder
+
+Ich habe alles in eine selbstgebaute Holzkiste eingebaut. Wer die Verkabelung sieht, schlägt evtl. die Hände über den Kopf zusammen. Doch bendenke, das ist ein Prottyp, und ich habe 'zig mal umgebaut. Wenn ich das Gerät neu aufbauen würde, wüsste ich jetzt, wo ich alle hinsetze...
+
+Als Holz kann ich nur Siebdruckplatten empfehlen, dann kann man die Kiste einfach auf die Erde stellen - trotz Schnee oder Regen. Koffer oder andere Behälter gehen natürlich auch!
