@@ -36,9 +36,15 @@ Eine Zündung über MosFets wollte ich vermeiden. Ich habe da lieber in die Fert
 ## Ansteuerung Relaiskarten
 
 Zur Ansteuerung habe ich fertige Relaiskarten mit Optokoppler gewählt. Da die Schieberegister nur geringe Ströme schalten können, musste eine möglichst praktikable Lösung her, ohne irgendwelche Verstärker dafür zu bauen. In der "Bucht" gibt es diverse fertige Platinen. Suche dort mal nach "8 Kanal Relais Modul Optokoppler". Dann wirst du schnell fündig. 
-In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der Schieberegisterhabe ich nur am ersten Register mit dargestellt. Der Rest sollte selbsterklärend sein:
+In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander dargestellt. Spannungversorgungen der Schieberegister sind nur am ersten Register mit dargestellt. Der Rest sollte selbsterklärend sein. Der Schaltstrom reicht aus, um parallel zum Eingang zu den jeweiligen Relais eine LED leuchten zu lassen. Die Verschaltung habe ich der Übersicht halber nicht im Bild. 
 
 ![](https://github.com/Reclof/pyrostepper/blob/main/SchemaSchieberegisterRelais.png)
+
+## Ansteuerung 7-Segment-Anzeige
+
+Bevor ich das LCD und die Programmiertasten mit integriert hatte, wurde der Status nur über eine 7-Segment-Anzeige ausgegeben. Dies war mit aber zu dürftig. Aber ich habe sie einfach mit dran gelassen - man könnte sie auch gut weglassen.
+Die 7-Segmentanzeige wird über ein zusätzliches Schieberegister angesteuert:
+
 
 ## Steuerungstasten
 
