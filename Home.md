@@ -45,6 +45,7 @@ In diesem Bild habe ich hauptzächlich die Verschaltung der ICs untereinander da
 Bevor ich das LCD und die Programmiertasten mit integriert hatte, wurde der Status nur über eine 7-Segment-Anzeige ausgegeben. Dies war mit aber zu dürftig. Aber ich habe sie einfach mit dran gelassen - man könnte sie auch gut weglassen.
 Die 7-Segmentanzeige wird über ein zusätzliches Schieberegister angesteuert:
 
+![](https://github.com/Reclof/pyrostepper/blob/main/7segmentschift.png)
 
 ## Steuerungstasten
 
