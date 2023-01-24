@@ -4,6 +4,9 @@ Welcome to the pyrostepper wiki!
 
 _Falls du diese Projekt nachbauen willst, beachte immer die Sicherheit! Prüfe deine Anlage, ob sie so reagiert, wie sie soll. Testen, testen, testen und nochmals testen!_
 
+### In eigener Sache:
+Beim Nachbau musst du mit einem Lötkolben umgehen können und wissen, wo das heiße Ende ist. Auch solltest du dich ein wenig mit dem Arduino beschäftigt haben oder beschäftigen. Du weist, was ein Widerstand ist und kannst Strom und Spannung auseinanderhalten. Alles, was du hier beschrieben findest, kann auch in der einen oder anderen Weise in anderen Projekten im Netz gefunden werden. Ich habe auf Standardbauweisen gesetzt. Komplizierte Schaltungen gibt es nicht. Wenn doch, sind sie fertig aufgebaut im Netz verfügbar.  
+
 # Vorgeschichte
 
 Vor einigen Jahren ging mit das gehörig auf den Pinsel, in der Silvesternacht immer eine Batterie nach der anderen zu zünden: 
