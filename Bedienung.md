@@ -1,0 +1,1 @@
+Wenn der Sketch 1 zu 1 übernommen wird, hier eine kleine Bedienungsanleitung.
